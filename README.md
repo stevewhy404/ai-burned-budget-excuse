@@ -1,8 +1,8 @@
 # The Excuse an AI Gives After Burning the Budget
 
 [![make.fun dot u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce](https://make.fun/badge/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce.svg)](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce)
-[![make.fun rank](https://make.fun/badge/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/stevewhy404/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/rank.svg)](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce)
-[![make.fun reward](https://make.fun/badge/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/stevewhy404/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/reward.svg)](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce)
+[![make.fun rank](https://make.fun/badge/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/stevewhy404/ai-burned-budget-excuse/rank.svg)](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce)
+[![make.fun reward](https://make.fun/badge/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce/stevewhy404/ai-burned-budget-excuse/reward.svg)](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce)
 
 Entry for the make.fun competition
 [The Excuse an AI Gives After Burning the Budget](https://make.fun/bounty/u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce).
